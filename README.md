@@ -93,3 +93,7 @@ python -m unittest discover -s tests
 - `mac_key`：校验密文和文件记录
 
 文件内容使用 SM4-CTR 加密，完整性校验使用 HMAC-SM3。这样即使密文文件被手动修改，`verify` 命令也能检测出来。
+
+## 课程报告
+
+报告 PDF 放在 `report/作品报告_张语瞳_PB24051055.pdf`。
