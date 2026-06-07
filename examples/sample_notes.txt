@@ -1,0 +1,5 @@
+This is a small sample file for the SM vault demo.
+
+It can be added to the encrypted vault, listed by encrypted metadata,
+verified by HMAC-SM3, and extracted with the correct password.
+
